@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Keep last tab on",
+  "version": "1.0",
+  "description": "防止在关闭最后一个标签页时关闭整个浏览器窗口。",
+  "permissions": ["tabs", "storage"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "options_page": "options.html"
+}
